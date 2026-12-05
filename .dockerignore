@@ -1,0 +1,6 @@
+.git
+.venv
+__pycache__
+.ipynb_checkpoints
+3DCV.mp4
+*.html

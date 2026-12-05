@@ -1,0 +1,10 @@
+services:
+  cv-environment:
+    build: .
+    container_name: 3d-reconstruction-jupyter
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
