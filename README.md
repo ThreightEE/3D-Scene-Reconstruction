@@ -330,6 +330,7 @@ erDiagram
 ## Mathematical Formulation
 
 * **Brown-Conrady Distortion Model:**  
+
 $$
 \begin{aligned}
 x' &= x (1 + k_1 r^2 + k_2 r^4 + k_3 r^6) + 2 p_1 x y + p_2 (r^2 + 2x^2) \\
@@ -338,21 +339,25 @@ y' &= y (1 + k_1 r^2 + k_2 r^4 + k_3 r^6) + p_1 (r^2 + 2y^2) + 2 p_2 x y
 $$
 
 * **Epipolar Line Constraint:**  
+
 $$
 E = [t]_\times R, \qquad F = K^{-T} E K^{-1}, \qquad l' = F x
 $$
 
 * **Linear Triangulation via SVD:**  
+
 $$
 A X = 0, \qquad A = \begin{bmatrix} x_i P_i^{(3)} - P_i^{(1)} \\ y_i P_i^{(3)} - P_i^{(2)} \end{bmatrix}, \qquad X = V_{[:,-1]}
 $$
 
 * **Pinhole Back-Projection to Camera Coordinates:**  
+
 $$
 Z = \frac{d}{255} \cdot Z_{\max}, \qquad X = \frac{(u - c_x) Z}{f_x}, \qquad Y = \frac{(v - c_y) Z}{f_y}
 $$
 
 * **Euclidean World Space Transformation:**  
+
 $$
 \begin{bmatrix} X_w \\ Y_w \\ Z_w \\ 1 \end{bmatrix} = T_{W \to C}^{-1} \begin{bmatrix} X_c \\ Y_c \\ Z_c \\ 1 \end{bmatrix}, \qquad P_{\text{upright}} = R_x(\pi) P_w
 $$
